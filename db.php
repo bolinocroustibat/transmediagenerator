@@ -1,7 +1,7 @@
 <?php
 
 	/* STOCKAGE DES PROJETS GENERES (SQLITE) */
-	// Le fichier de base n'est pas versionné et est exclu du déploiement (cf. .gitignore et deploy_tag.yml)
+	// Le fichier de base n'est pas versionné et est exclu du déploiement (cf. .gitignore et ci.yaml)
 	define('DB_FILE', __DIR__.'/data/transmedia.sqlite');
 
 	function db() {

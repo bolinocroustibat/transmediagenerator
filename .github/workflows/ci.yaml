@@ -1,4 +1,4 @@
-name: Deploy to prod when tag
+name: Deploy to prod on tag
 
 on:
   push:
@@ -10,7 +10,7 @@ jobs:
     name: Deploy to prod from ${{ github.ref_name }}/${{ github.sha }}
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v3
+      - uses: actions/checkout@v7
 
       - name: Install SSH key
         uses: shimataro/ssh-key-action@v2
